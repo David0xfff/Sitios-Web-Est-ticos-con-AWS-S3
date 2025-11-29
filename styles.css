@@ -1,0 +1,146 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.header {
+    background-color: #1f3a93; /* Azul oscuro corporativo */
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.header h2 {
+    margin: 5px 0 15px 0;
+    font-weight: 300;
+    font-size: 1.2em;
+    color: #a7c5eb; /* Azul claro para el título */
+}
+
+.header a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.summary {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    font-style: italic;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+/* Estilos de Contenido Principal */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.section {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.section h3 {
+    color: #1f3a93;
+    border-bottom: 2px solid #a7c5eb;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+/* Experiencia Laboral */
+.job-entry {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid #1f3a93;
+}
+
+.job-entry h4 {
+    margin: 0;
+    color: #000;
+    font-size: 1.1em;
+}
+
+.company {
+    font-style: italic;
+    color: #666;
+    margin: 5px 0 10px 0;
+}
+
+.job-entry ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.job-entry li {
+    margin-bottom: 5px;
+}
+
+/* Habilidades y Lenguajes */
+.skills-group {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    margin-right: 5%;
+}
+
+.skills-group h4 {
+    color: #333;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.skills-group ul {
+    list-style-type: none;
+    padding: 0;
+    columns: 2; /* Para mostrar las herramientas en dos columnas si es posible */
+}
+
+.skills-group li {
+    background-color: #e6e6fa; /* Lavanda claro */
+    margin: 5px 5px 5px 0;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    display: inline-block;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #ddd;
+    color: #333;
+    font-size: 0.8em;
+    margin-top: 20px;
+}
+
+/* Responsive básico */
+@media (max-width: 768px) {
+    .skills-group {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    .skills-group ul {
+        columns: 1;
+    }
+}
